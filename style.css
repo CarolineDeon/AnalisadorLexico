@@ -1,0 +1,147 @@
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: #f3f3f3;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+h1, h3, h4 {
+    color: #1e3a8a;
+}
+
+input {
+    padding: 10px;
+    width: 250px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    margin-right: 10px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 16px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #1e40af;
+}
+
+
+#tokensList {
+    margin-top: 10px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.chip {
+    background: #dbeafe;
+    padding: 6px 12px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    animation: fadeIn 0.2s ease-in-out;
+}
+
+.chip button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    color: #b91c1c;
+}
+
+.chip button:hover {
+    color: #7f1d1d;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-6px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+
+#simSteps {
+    background: #f8fafc;
+    padding: 12px;
+    border-radius: 8px;
+    min-height: 70px;
+    white-space: pre-line;
+}
+
+#tabelaAFD {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: "Segoe UI", sans-serif;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+#tabelaAFD thead th {
+    background: #0d253f;
+    color: #fff;
+    padding: 10px 6px;
+    text-align: center;
+    border: 1px solid #0a1a2c;
+    font-weight: 600;
+}
+
+#tabelaAFD thead th:not(:first-child):not(.final-col) {
+    width: calc((100% - 140px) / var(--num-simbolos));  
+}
+
+#tabelaAFD .final-col {
+    width: 80px;
+}
+
+#tabelaAFD tbody tr {
+    background: #0f1b2d;
+    color: #c9d6e1;
+    border-bottom: 1px solid #1b2b41;
+}
+
+#tabelaAFD tbody tr:nth-child(even) {
+    background: #132033;
+}
+
+#tabelaAFD tbody tr.final-true {
+    background: #c7f5d8 !important;
+    color: #1b3b1e !important;
+    font-weight: bold;
+}
+
+#tabelaAFD td {
+    padding: 6px;
+    text-align: center;
+    border: 1px solid #1a2b40;
+}
+
+#tabelaAFD td:first-child {
+    text-align: left;
+    font-weight: 600;
+    color: #7fffd4;
+    padding-left: 10px;
+}

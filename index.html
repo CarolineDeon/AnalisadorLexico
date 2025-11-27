@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Analisador Léxico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Analisador Léxico</h1>
+
+    <div class="card">
+        <h3>Cadastrar token (somente letras):</h3>
+        <input id="cadToken" maxlength="30" autocomplete="off" placeholder="ex: abacate">
+        <button id="btnCadastrar">Cadastrar</button>
+        <button id="btnLimpar">Limpar tokens</button>
+
+        <h4>Tokens cadastrados:</h4>
+        <div id="tokensList" class="tokens-list"></div>
+    </div>
+
+    <div class="card">
+        <h3>Testar token:</h3>
+        <input id="testToken" autocomplete="off" placeholder="Digite e pressione ESPAÇO">
+
+        <h3>Passo a passo:</h3>
+        <pre id="simSteps">Ainda não digitado.</pre>
+    </div>
+
+    <div class="card">
+        <h3>Tabela do AFD</h3>
+        <table id="tabelaAFD" style="--num-simbolos:26;">
+            <thead>
+                <tr>
+                    <th>Estado</th>
+                    <th class="sym">a</th><th class="sym">b</th><th class="sym">c</th><th class="sym">d</th><th class="sym">e</th><th class="sym">f</th><th class="sym">g</th>
+                    <th class="sym">h</th><th class="sym">i</th><th class="sym">j</th><th class="sym">k</th><th class="sym">l</th><th class="sym">m</th><th class="sym">n</th>
+                    <th class="sym">o</th><th class="sym">p</th><th class="sym">q</th><th class="sym">r</th><th class="sym">s</th><th class="sym">t</th>
+                    <th class="sym">u</th><th class="sym">v</th><th class="sym">w</th><th class="sym">x</th><th class="sym">y</th><th class="sym">z</th>
+                    <th class="final-col">Final</th>
+                </tr>
+            </thead>
+
+            <tbody></tbody>
+        </table>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
